@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Steganography Tool</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔒 Advanced Steganography Tool</h1>
+    <div class="tabs">
+      <button id="encodeTab" class="tab active">Encode Message</button>
+      <button id="decodeTab" class="tab">Decode Message</button>
+    </div>
+
+    <div id="encodeSection" class="section active">
+      <label>Select Image to Encode:
+        <input type="file" id="encodeImageInput" accept="image/*">
+      </label>
+      <img id="encodePreview" class="preview" />
+
+      <label>Message to Encode:
+        <textarea id="messageInput" rows="4" cols="50"></textarea>
+      </label>
+      <p id="charCount">Characters: 0</p>
+
+      <label>Password:
+        <input type="password" id="encodePassword">
+      </label>
+      <label>Confirm Password:
+        <input type="password" id="encodeConfirmPassword">
+      </label>
+
+      <button id="encodeBtn">Encode & Download</button>
+    </div>
+
+    <div id="decodeSection" class="section hidden">
+      <label>Select Encoded Image:
+        <input type="file" id="decodeImageInput" accept="image/*">
+      </label>
+      <img id="decodePreview" class="preview" />
+
+      <label>Password:
+        <input type="password" id="decodePassword">
+      </label>
+
+      <button id="decodeBtn">Decode Message</button>
+      <p id="decodedMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
